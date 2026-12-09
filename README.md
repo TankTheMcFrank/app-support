@@ -1,2 +1,3 @@
-# app-support
-Support site for apps by Frank Herring
+# App Support
+
+Support and privacy information for Stillroom and Simple Envelope Budgeting.
